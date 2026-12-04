@@ -3,6 +3,7 @@
 # Copyright (C) 2026 Mohssine <https://github.com/MohssineX>
 # SPDX-License-Identifier: GPL-3.0-only
 
+# Import libraries
 import sys
 import signal
 import random
